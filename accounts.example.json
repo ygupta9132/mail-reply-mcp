@@ -1,0 +1,21 @@
+{
+  "accounts": [
+    {
+      "id": "zoho-work",
+      "provider": "zoho",
+      "email": "you@yourdomain.in",
+      "passwordEnv": "ZOHO_WORK_APP_PASSWORD",
+      "displayName": "Your Name",
+      "zoho": { "region": "in", "paid": true },
+      "signature": "Regards,\nYour Name",
+      "allowSend": false
+    },
+    {
+      "id": "gmail",
+      "provider": "gmail",
+      "email": "you@gmail.com",
+      "passwordEnv": "GMAIL_APP_PASSWORD",
+      "allowSend": false
+    }
+  ]
+}
