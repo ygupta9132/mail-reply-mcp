@@ -131,6 +131,12 @@ npm run build
 npm run test:e2e    # end-to-end, against a local GreenMail server
 ```
 
+Run these from PowerShell or `cmd`, not Git Bash. Under Git Bash the working
+directory reaches node with a different drive-letter case, vitest is resolved
+twice, and every file fails collection with "Vitest failed to find the current
+suite" before a single test runs. The tests are fine when that happens; the
+shell is not.
+
 The end-to-end tests need a throwaway GreenMail mail server (IMAP + SMTP in memory) on localhost:
 
 ```
@@ -141,5 +147,5 @@ Remove it afterwards with `docker rm -f mailreply-greenmail` (never `docker volu
 
 Known flake on this Windows machine: a full `npm run test:e2e` now and then loses a test worker with
 exit code `3221226505` (`0xC0000409`), a silent native crash inside node.exe. It also happens outside
-vitest, with no third-party DLLs loaded, and was not traced to this code (agent changelog Tooling 0002
-has the investigation). Rerun when it happens; it is not a failing test.
+vitest, with no third-party DLLs loaded, and was not traced to this code. Rerun when it
+happens; it is not a failing test.
