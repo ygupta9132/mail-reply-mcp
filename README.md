@@ -1,5 +1,7 @@
 # Mail Reply MCP
 
+[![CI](https://github.com/ygupta9132/mail-reply-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/ygupta9132/mail-reply-mcp/actions/workflows/ci.yml)
+
 An MCP server that lets Claude read your Zoho Mail and Gmail and write replies in the right thread.
 Replies are saved as **drafts** in the mailbox by default; you open Zoho or Gmail, check the draft, and
 press Send. Sending straight from Claude is possible per account once you switch it on.
